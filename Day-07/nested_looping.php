@@ -1,6 +1,6 @@
 <?php
     
-    // Pattern - 1;
+    // Patterns - 1;
 
     echo "<h2>Pattern - 1</h2><br>";
     
